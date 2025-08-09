@@ -23,7 +23,7 @@ player_Img = pygame.image.load(player1)
 playerX = 300
 playerY = 420
 playerX_change = 0
-a = 5   # player speed
+a = 0.5  # player speed
 
 enemy_Img = pygame.image.load('spaceship (3).png')
 enemy_Img = []
@@ -33,8 +33,8 @@ enemyX_change = []
 enemyY_change = []
 num_enemies = 8
 
-b = 4   # enemyX_change
-c = 25  # enemyY_change
+b = 0.4 # enemyX_change
+c = 30 # enemyY_change
 
 for i in range(num_enemies):
     enemy_Img.append(pygame.image.load('ufo.png'))
@@ -50,7 +50,7 @@ bullet_Img = pygame.image.load('laser.png')
 bulletX = 300
 bulletY = 425
 bulletX_change = 0
-bulletY_change = 15
+bulletY_change = 8
 bullet_state = "ready"
 
 score_value = 0
@@ -163,9 +163,9 @@ while running:
 
                 level_change(TextX,TextY)
                 player_Img = pygame.image.load(player1)
-                a = 5
-                b = 0
-                c = 2
+                a = 0.5
+                b = 0.4
+                c = 45
                 num_enemies = 4
             elif score_value>=10 and score_value<20:
                 d = 'background2.jpg'
@@ -173,9 +173,9 @@ while running:
                 level_change(TextX,TextY)
                 player1= 'spaceship (1).png'
                 player_Img = pygame.image.load(player1)
-                a = 6
-                b = 5
-                c = 25
+                a = 0.6
+                b = 0.5
+                c = 60
                 num_enemies = 6
             else:
                 d = 'background3.jpg'
@@ -183,9 +183,9 @@ while running:
                 level_change(TextX,TextY)
                 player1 = 'spaceship (2).png'
                 player_Img = pygame.image.load(player1)
-                a = 8
-                b = 6.5
-                c = 25
+                a = 0.7
+                b = 0.6
+                c = 70
                 num_enemies = 8
             enemyX[i] = random.randint(0, 620)
             enemyY[i] = random.randint(0, 80)
